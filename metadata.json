@@ -1,0 +1,6 @@
+{
+  "name": "BALSONS JTRWF Gate Entry Portal",
+  "description": "Standalone BALSONS-branded Gate Entry Portal for JTRWF employee, vehicle, tool and equipment movements, printable asset challans, offline capture, and audit reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
